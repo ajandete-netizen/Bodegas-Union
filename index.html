@@ -1,0 +1,108 @@
+<!--==========================================================-->
+<!--===================PAMELA CAMPA LUGO=======================-->
+<!--=====================ENTREGABLE 4==========================-->
+<!--============================================================-->
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <!--Meta datos-->
+  <meta charset="UTF-8">
+  <meta name="description" content="Este desarrollo web contiene un carro de compras para las flores de peluche">
+  <meta name="author" content="Alan Jandette">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--Titulo de la página como aparece en el navegador-->
+<title> Floreria | Bodega Unión</title> 
+
+<!--Enlaces para las apis y tipografias-->
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<!--Enlace a la hoja de estilo /CSS-->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<!--=========================INICIO DEL BODY============================-->
+<body>
+ <!-- Encabezado / navegación principal -->
+  <header class="site-header" id="inicio-bodegaunion">
+    <a class="site-logo" href="#bodegaunion" aria-label="Ir al inicio">Bodega<span>Unión</span></a>
+
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#bodegaunion">Inicio</a>
+      <a class="main-nav__link" href="#productos">Productos</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- Botón del menú para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+  </header>
+
+
+  <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#bodegaunion">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+   <!--SECCIÓN PRINCIPAL-->
+
+   <!--CARRUSEL DE IMAGENES DEL HERO-->
+
+ <main id="inicio-hero">
+
+<section id="productos" class="carousel-section container">
+      <h2>Novedades</h2>
+
+
+
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+
+            <!--IMAGEN 1 CARRUSEL-->
+
+          <div class="carousel-slide">
+            <img src="img/hero1.png" alt="Ensamblaje de grafica">
+            <p class="carousel-caption">             POTENCIA ABSOLUTA            </p>
+          </div>
+
+
+          <div class="carousel-slide">
+            <img src="img/hero2.png" alt="Tequila Luis Miguel" class="img-completa">
+            <p class="carousel-caption" id="hero2">           EL SOL ILUMINA LA TIERRA           </p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/hero3.png" alt="Monitor ROG">
+            <p class="carousel-caption">            VIVACIDAD Y FLUIDES AL LIMITE           </p>
+          </div>
+
+        </div> <!-- cierre de carousel-track -->
+
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+
+
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div> <!-- cierre de carousel -->
+    </section>
+
+
+
+
+
+ </main>
+
+<script src="js/script.js"></script>
+</body>
+
+
+
+
+</html>
