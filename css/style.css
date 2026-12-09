@@ -255,3 +255,140 @@ button {
   object-fit: contain;
   background: #0b0b0b;   /* rellena los lados con el mismo negro del fondo */
 }
+
+
+.footer-bodegaunion {
+  background: black;
+  color: #EDB72B;
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: "Indie Flower", 'cursive';
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+
+.footer-logo img {
+  max-width: 280px;
+  width: 220;
+  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+  height: auto;
+  display: block;
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--violet);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: white;
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+}
+
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  font-size: 1.7rem;
+}
+
+
+.social-icons a {
+  color: var(--violet);
+  border: 1.5px solid var(--violet);
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: var(--orange);
+  color: white;
+  background: rgba(255, 107, 60, 0.1);
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+
+
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+ 
+  }
