@@ -257,6 +257,66 @@ button {
 }
 
 
+/*SECCION DE PRODUCTOS*/
+section { 
+    padding: .7rem 0; 
+}
+.section-productosbodegaunion { 
+    text-align: center; 
+    max-width: 1920px; 
+    margin-bottom: 0rem; 
+    padding: 6rem 2rem;
+}
+.section-productosbodegaunion h2 { 
+    font-size: clamp(1.8rem, 4vw, 2.5rem); 
+    margin-top: .3rem; 
+    color: black;
+}
+
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.7rem;
+  flex-wrap: wrap;
+  padding: 0.75rem;
+  margin-bottom: 2.5rem;
+  background: var(--cream);
+  border: none;
+  border-radius: 0px;
+  box-shadow: none;
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: white;
+  color: black;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover {
+  background: black;
+  color: #EDB72B;
+}
+
+
+.category-pill.is-active {
+  background: #EDB72B;
+  color: black;
+}
+
+
 .footer-bodegaunion {
   background: black;
   color: #EDB72B;
